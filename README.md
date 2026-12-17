@@ -174,7 +174,7 @@ I learned by building real projects end-to-end: semantic HTML/CSS, JavaScript, R
 
 🔗 https://www.linkedin.com/in/vanessa-yuri-a-brito
 
-🧾 https://www.kickresume.com/cv/vanessa-y-a-brito-en
+🧾 https://www.kickresume.com/cv/vanessa-yuri-a-b_en
 
 ---
 
