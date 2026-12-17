@@ -60,8 +60,8 @@ Abaixo estão os projetos que melhor representam minha evolução técnica e cap
   - APIs externas
   - Testes automatizados básicos
   - Deploy Full Stack
-  
-  → Frontend (React): https://github.com/VanessaYuriAB/o-que-e-que-tem-frontend
+
+  → Frontend (React): https://github.com/VanessaYuriAB/o-que-e-que-tem-frontend  
   → Backend (Node/Express): https://github.com/VanessaYuriAB/o-que-e-que-tem-backend
 
 ### 🌐 Projetos Full Stack
