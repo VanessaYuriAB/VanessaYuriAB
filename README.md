@@ -27,13 +27,11 @@ Hoje sigo evoluindo através da construção de produtos reais, aprofundando con
 
 Abaixo estão os projetos que melhor representam minha evolução técnica e capacidade de construir aplicações completas:
 
-### 🥣 Projeto Atual (MVP Full Stack)
-
-- 🔹**O que é que tem? Na sopa, creme ou patê**
+### 🥣 O que é que tem? Na sopa, creme ou patê - Full Stack (Projeto Atual)
 
   Projeto autoral construído após a conclusão do Bootcamp de Desenvolvimento Web da TripleTen.
 
-  Trata-se de um MVP de uma plataforma digital voltada à redução do desperdício alimentar através da transformação de ingredientes próximos ao vencimento em sopas, cremes e patês.
+  Trata-se de uma aplicação para uma plataforma digital voltada à redução do desperdício alimentar através da transformação de ingredientes próximos ao vencimento em sopas, cremes e patês.
 
   #### Frontend concluído
 
@@ -44,7 +42,7 @@ Abaixo estão os projetos que melhor representam minha evolução técnica e cap
   - Zustand para gerenciamento de estado global
   - PropTypes para validação de propriedades
   - Mock Backend compatível com futura API real
-  - Sistema de autenticação preparado para JWT
+  - Sistema de autenticação preparado para JWT (httpOnly)
   - Carrinho persistente
   - Sistema de pedidos
   - Sistema de assinatura
@@ -53,64 +51,33 @@ Abaixo estão os projetos que melhor representam minha evolução técnica e cap
 
   #### Próxima etapa
 
-  Atualmente iniciando a implementação do backend com:
+  Atualmente finalizando a implementação do backend com:
   - Node.js
   - Express
   - MongoDB Atlas
-  - JWT com Cookies HttpOnly
+  - JWT duplo com Cookies HttpOnly
   - Integração Frontend ↔ Backend
   - APIs externas
   - Testes automatizados básicos
   - Deploy Full Stack
   
-  → Frontend: https://github.com/VanessaYuriAB/o-que-e-que-tem-frontend
+  → Frontend (React): https://github.com/VanessaYuriAB/o-que-e-que-tem-frontend
+  → Backend (Node/Express): https://github.com/VanessaYuriAB/o-que-e-que-tem-backend
 
-### 🌐 Full Stack
+### 🌐 Projetos Full Stack
 
-- 🔹 **News Explorer (Projeto final)**  
+- 🔹 **News Explorer**  
 
   Pesquisa de notícias (API externa) com login, JWT e artigos salvos em perfil autenticado.
 
   → Frontend (React): https://github.com/VanessaYuriAB/news-explorer-frontend  
   → Backend (Node/Express): https://github.com/VanessaYuriAB/news-explorer-backend
 
-- 🔹 **Around U.S. Full Stack**  
+- 🔹 **Around The USA**  
 
-  Aplicação com React + Node + JWT. Integra frontend e backend com API REST protegida, tratamento de erros e deploy em cloud.
+  Aplicação com React + Node + Express + JWT. Integra frontend e backend com API REST protegida, tratamento de erros e deploy em cloud (atualmente, Vercel e Render).
 
-  → https://github.com/VanessaYuriAB/web_project_api_full
-
-### ⚛️ Frontend + Arquitetura
-
-- 🔹 **Around U.S. (React)**  
-
-  SPA com React + Vite, Hooks, Context API e integração completa com API REST.
-
-  → https://github.com/VanessaYuriAB/web_project_around_react
-
-### 🔧 Backend
-
-- 🔹 **Around U.S. API (Express)**  
-
-  Backend com Node.js, Express e MongoDB. API RESTful com regras de negócio, persistência e autenticação (CRUD usuários/cartões).
-
-  → https://github.com/VanessaYuriAB/web_project_around_express
-
-### 🔐 Auth (JWT)
-
-- 🔹 **Around U.S. Auth**  
-
-  React + JWT com autenticação, controle de sessão e proteção de rotas.
-
-  → https://github.com/VanessaYuriAB/web_project_around_auth
-
-### 🗺️ JavaScript (Vanilla)
-
-- 🔹 **Around U.S.**  
-
-  Aplicação interativa com CRUD e integração com API REST.
-
-  → https://github.com/VanessaYuriAB/web_project_around
+  → Monorepo: https://github.com/VanessaYuriAB/web_project_api_full
 
 _OBS: repositórios focados em fundamentos (arquitetura e boas práticas) fazem parte da_
 _minha base de evolução e complementam os projetos principais, como: HTML semântico, CSS_ 
@@ -136,7 +103,7 @@ _modular com BEM (Flat), Organização de código, reusabilidade e versionamento
 
 **Ferramentas**: Git/GitHub · VS Code · Bash · Figma · ESLint · Prettier · Husky · lint-staged
 
-**Deploy & Infra**: Vercel · Google Cloud Compute Engine (GCP) · Nginx (conceitos e uso) · SSL (Let's Encrypt) · DNS · Linux/Ubuntu · PM2
+**Deploy & Infra**: Vercel · Render · Google Cloud Compute Engine (GCP) · Nginx (conceitos e uso) · SSL (Let's Encrypt) · DNS · Linux/Ubuntu · PM2
 
 #### Atualmente estudando
 
