@@ -5,7 +5,7 @@ Sou **Desenvolvedora Web Full Stack (MERN) Júnior**, com experiência prática 
 📍 São Paulo, Brasil · 🌐 Aberta a oportunidades (remoto/híbrido)  
 📩 Contato: emaildavanessayuri@gmail.com  
 🔗 LinkedIn: https://www.linkedin.com/in/vanessa-yuri-a-brito  
-🧾 Currículo: https://www.kickresume.com/cv/vanessa-y-a-brito
+🧾 Currículo: https://www.kickresume.com/cv/vanessa-yuri-a-b
 
 ---
 
